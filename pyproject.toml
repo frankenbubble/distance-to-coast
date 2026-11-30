@@ -2,8 +2,8 @@
 name = "distance-to-coast"
 version = "0.1.0"
 requires-python = ">=3.12"
-dependencies = [
-    "shapely",
-    "pyproj",
-    "geopandas",
-]
+# No runtime dependencies: the worker uses only the Python standard library.
+dependencies = []
+
+[dependency-groups]
+dev = ["workers-py", "workers-runtime-sdk"]
